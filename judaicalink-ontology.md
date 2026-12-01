@@ -1066,6 +1066,26 @@ jl:currentSubjects
     rdfs:range xsd:integer .
 ```
 
+#### jl:dataStateStart
+```
+jl:dataStateStart
+    a rdf:Property ;
+    rdfs:label "data state, start"@en, "Datenstand, Beginn"@de ;
+    rdfs:comment "The earliest date of the external sources a dataset version or an input rests on: the date of an export or dump, the day of a crawl or of the requests to an API. With jl:dataStateEnd the interval of the data state; both are the same for one date. Not the time the content is about (dcterms:temporal) and not when the version was made (dcterms:issued). The value is an xsd:date, or an xsd:gYearMonth or xsd:gYear where only the month or year is known."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:range rdfs:Literal .
+```
+
+#### jl:dataStateEnd
+```
+jl:dataStateEnd
+    a rdf:Property ;
+    rdfs:label "data state, end"@en, "Datenstand, Ende"@de ;
+    rdfs:comment "The latest date of the external sources a dataset version or an input rests on; see jl:dataStateStart."@en ;
+    rdfs:domain prov:Entity ;
+    rdfs:range rdfs:Literal .
+```
+
 ### Deprecated terms
 
 Terms of earlier versions; where there is one, the comment names the term to use instead.
